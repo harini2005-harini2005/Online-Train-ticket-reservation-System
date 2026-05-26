@@ -1,0 +1,367 @@
+/* ============================================================
+   Seat Booking Page Styles
+   ============================================================ */
+
+.booking-page {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+/* Header */
+.booking-header {
+  position: relative;
+  background: linear-gradient(135deg, #0d1b5e, #1a237e, #283593);
+  padding: 50px 20px 40px;
+  overflow: hidden;
+}
+
+.booking-header-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1920&q=80') center/cover;
+  opacity: 0.08;
+}
+
+.booking-header-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.booking-header-content h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: white;
+  margin: 12px 0 6px;
+}
+
+.booking-header-content p {
+  color: rgba(255,255,255,0.8);
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.booking-route {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.route-arrow-white {
+  color: #ffd54f;
+  font-size: 20px;
+}
+
+/* Content Layout */
+.booking-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+.booking-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Section Cards */
+.booking-section-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.section-heading {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 16px;
+}
+
+.section-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.section-hint {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 16px;
+}
+
+/* Seat Legend Mini */
+.seat-legend-mini {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-mini-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+}
+
+.legend-mini-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+/* Coach Mini */
+.coach-mini {
+  margin-bottom: 16px;
+}
+
+.coach-mini-header {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 8px;
+  padding: 4px 10px;
+  background: #e8eaf6;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.seats-mini-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.seat-mini {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  border: 2px solid transparent;
+}
+
+.seat-mini:hover:not(.disabled) {
+  transform: scale(1.15);
+  border-color: rgba(255,255,255,0.5);
+}
+
+.seat-mini.disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.seat-mini.selected {
+  border: 2px solid #ffd54f;
+  box-shadow: 0 0 8px rgba(26, 35, 126, 0.5);
+}
+
+.seat-mini-num {
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.selected-seats-info {
+  background: #e8eaf6;
+  color: #1a237e;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+/* Passenger Form */
+.passenger-form {
+  border: 2px solid #e8eaf6;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  transition: border-color 0.2s;
+}
+
+.passenger-form:hover {
+  border-color: #3949ab;
+}
+
+.passenger-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.passenger-num {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a237e;
+  background: #e8eaf6;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.remove-passenger-btn {
+  background: #ffebee;
+  border: none;
+  color: #f44336;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.remove-passenger-btn:hover {
+  background: #f44336;
+  color: white;
+}
+
+.passenger-fields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+/* Booking Sidebar */
+.booking-sidebar {
+  position: sticky;
+  top: 90px;
+}
+
+.booking-summary {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border: 2px solid #e8eaf6;
+}
+
+.summary-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e8eaf6;
+}
+
+.summary-train {
+  margin-bottom: 12px;
+}
+
+.summary-train-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.summary-train-num {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.summary-route {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 16px;
+  background: #f8f9ff;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.summary-station {
+  font-weight: 600;
+  color: #1a237e;
+}
+
+.summary-arrow {
+  color: #ff6f00;
+  font-weight: bold;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.summary-row span:last-child {
+  font-weight: 600;
+  color: #333;
+}
+
+.summary-divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 12px 0;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.total-amount {
+  font-size: 22px;
+  color: #2e7d32;
+}
+
+.proceed-btn {
+  font-size: 15px;
+  padding: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .booking-content {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-sidebar {
+    position: static;
+    order: -1;
+  }
+
+  .passenger-fields {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .passenger-fields {
+    grid-template-columns: 1fr;
+  }
+}

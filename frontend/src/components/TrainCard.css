@@ -1,0 +1,240 @@
+/* ============================================================
+   Train Card Styles
+   ============================================================ */
+
+.train-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+}
+
+.train-card:hover {
+  box-shadow: 0 8px 40px rgba(26, 35, 126, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Header */
+.train-card-header {
+  padding: 16px 20px;
+  border-left: 5px solid #1a237e;
+  background: linear-gradient(135deg, #f8f9ff, #ffffff);
+}
+
+.train-info-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.train-number {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.train-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a237e;
+  margin-top: 2px;
+}
+
+.train-type-badge {
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Route */
+.train-route {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+  background: white;
+}
+
+.station {
+  flex: 1;
+  min-width: 0;
+}
+
+.station.text-right {
+  text-align: right;
+}
+
+.station-time {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a237e;
+  line-height: 1;
+}
+
+.station-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.station-label {
+  font-size: 11px;
+  color: #999;
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.route-line {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  position: relative;
+  min-width: 80px;
+}
+
+.route-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #1a237e;
+  flex-shrink: 0;
+}
+
+.route-track {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, #1a237e, #3949ab);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.duration-badge {
+  background: white;
+  border: 1px solid #e0e0e0;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+  position: absolute;
+  top: -12px;
+}
+
+.train-icon {
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 16px;
+}
+
+/* Footer */
+.train-card-footer {
+  padding: 16px 20px;
+  background: #f8f9ff;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.train-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.meta-icon {
+  font-size: 18px;
+}
+
+.meta-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a237e;
+  line-height: 1;
+}
+
+.meta-label {
+  font-size: 11px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.availability-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.availability-badge.available {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.availability-badge.filling {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.availability-badge.almost-full {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.availability-badge.waitlist {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
+
+.train-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .train-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .train-actions {
+    justify-content: stretch;
+  }
+
+  .train-actions .btn {
+    flex: 1;
+  }
+
+  .station-time {
+    font-size: 18px;
+  }
+}
